@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*~
+
+# Logs and temp
+*.log
+npm-debug.log*
+.env
+.env.local
+
+# Optional: local notes you don’t want public
+*.local
